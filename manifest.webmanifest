@@ -1,13 +1,12 @@
 {
  "name": "Qubox",
  "short_name": "Qubox",
- "description": "Denní sidequesty, body, ranky a postavička",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#040106",
- "theme_color": "#040106",
+ "background_color": "#02030a",
+ "theme_color": "#02030a",
  "icons": [
   {
    "src": "icon-192.png",
