@@ -1,4 +1,4 @@
-QUBOX 3.2 - aplikace na plochu
+QUBOX 3.3 - aplikace na plochu
 
 1) Rozbal ZIP.
 2) github.com/ondrej-pivokonsky/qubox > Add file > Upload files > pretahni VSECH 7 SOUBORU (ne slozku) > Commit changes.
